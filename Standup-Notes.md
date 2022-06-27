@@ -12,15 +12,11 @@
 ***
 
 # Week 2
-*What I did yesterday:
-*What I will do today:
-*Roadblocks experienced:
-***
 
 ## Monday June 27th
-*What I did yesterday:
-*What I will do today:
-*Roadblocks experienced:
+* **What I did yesterday:** Worked on setting up new database tables in dbeaver, started setting up my classes in eclipse
+* **What I will do today:** Continue to work on my database tables and figuring out what I will need to do with issue in eclipse to continue coding and starting end-to-end points
+* **Roadblocks experienced:** While working in eclipse my Source/main/java folder disappeared and lost my classes somehow. Relationship was not showing in my ER diagrams in DBeaver
 ***
 
 ## Tuesday June 28th
