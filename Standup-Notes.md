@@ -20,9 +20,9 @@
 ***
 
 ## Tuesday June 28th
-*What I did yesterday:
-*What I will do today:
-*Roadblocks experienced:
+* **What I did yesterday:** Reviewed progress of project 1 with Dan
+* **What I will do today:** Start working with my classes and creating my methods in the DAO
+* **Roadblocks experienced:** 2nd guessing myself and not thinking I am doing things correctly. 
 ***
 
 ## Wednesday June 29th
