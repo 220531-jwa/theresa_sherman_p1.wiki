@@ -26,9 +26,9 @@
 ***
 
 ## Wednesday June 29th
-*What I did yesterday:
-*What I will do today:
-*Roadblocks experienced:
+*What I did yesterday: Worked on connecting my DB to IDE
+*What I will do today: Continue to get my backend finished - DB and DAO
+*Roadblocks experienced: Doubting myself and my capabilities that are hindering my success on this project
 ***
 
 ## Thursday June 30th
