@@ -32,9 +32,9 @@
 ***
 
 ## Thursday June 30th
-*What I did yesterday:
-*What I will do today:
-*Roadblocks experienced:
+* **What I did yesterday:** DB is now connected to my IDE
+* **What I will do today:** Hoping to get started with my front end today and finish my backend 
+* **Roadblocks experienced:** Feeling like I am behind and second guessing myself
 
 ## Friday July 1st
 *What I did yesterday:
