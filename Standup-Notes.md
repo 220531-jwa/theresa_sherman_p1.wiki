@@ -33,7 +33,7 @@
 
 ## Thursday June 30th
 * **What I did yesterday:** DB is now connected to my IDE
-* **What I will do today:** Hoping to get started with my front end today and finish my backend 
+* **What I will do today:** Hoping to get finish my backend today and finishing my DAO 
 * **Roadblocks experienced:** Feeling like I am behind and second guessing myself
 
 ## Friday July 1st
