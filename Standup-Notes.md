@@ -37,7 +37,7 @@
 * **Roadblocks experienced:** Feeling like I am behind and second guessing myself
 
 ## Friday July 1st
-*What I did yesterday:
-*What I will do today:
-*Roadblocks experienced:
+* **What I did yesterday:** Worked on my back-end 
+* **What I will do today:** Starting my front-end 
+* **Roadblocks experienced:** taking me a long time to figure things out, continuously going back and reviewing the recordings. Not reaching out to teammates to get help.
 ***
